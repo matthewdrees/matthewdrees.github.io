@@ -68,7 +68,7 @@ It's hard to research NIH effectiveness.
 
 We should have a National Invention agenda, with a "well-tempered" balance of experiments.
 
-5. Deploy
+# 5. Deploy
 
 Elevators cost 4x more in the US than in Switzerland.
 
